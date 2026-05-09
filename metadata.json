@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Wordle Solver",
+  "description": "An AI-powered assistant to help solve 5-letter word puzzles using pattern matching and semantic filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
